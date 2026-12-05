@@ -6,7 +6,7 @@ BEGIN
     -- Wstawienie do tabeli 'historia' nazwy właściciela (OLD.wlasciciel),
     -- starego salda (OLD.saldo) oraz nowego salda (NEW.saldo)
     INSERT INTO historia (kto, stare_saldo, nowe_saldo)
-    VALUES ( ... , ... , ... ); -- <--- UZUPELNIJ TE TRZY WARTOŚCI
+    VALUES (OLD.wlasciciel, OLD.saldo, NEW.saldo);
 
     RETURN NEW;
 END;
